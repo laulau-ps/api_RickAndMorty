@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="shortcut icon" href="img/icone.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Rick and Morty Characters</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="main-content">
+
+        <header class="hero">
+            <img src="img/logo.svg" alt="Logo Rick and Morty">
+            <div class="container">
+                <div class="content">
+                    <h1>Todos personagens em um só <span>lugar</span>.</h1>
+                    <div class="descricao">
+                        <p>Esta documentação ajudará você a se familiarizar com os recursos da API de Rick e Morty e mostrará como fazer diferentes consultas para que você possa aproveitá-la ao máximo.</p>
+                        <a href="https://rickandmortyapi.com/" target="_blank" class="btn">Link documentação</a>
+                    </div>
+                    <p>Wubba lubba dub dub!</p>
+                </div>
+                <img src="img/HighlightImage.png" alt="Rick and Morty Highlight">
+            </div>
+        </header>
+
+        <nav class="filter-content">
+            <div class="controls">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Buscar personagem...">
+                </div>
+                <div class="filter-box">
+                    <select id="statusFilter">
+                        <option value="">Status: Todos</option>
+                        <option value="alive">Status: Vivo</option>
+                        <option value="dead">Status: Morto</option>
+                        <option value="unknown">Status: Desconhecido</option>
+                    </select>
+                </div>
+            </div>
+        </nav>
+
+        <section class="characterSection">
+            <p class="section-title">Personagens</p>
+            <div id="charactersGrid" class="characters-grid">
+                </div>
+        </section>
+        
+        <footer class="load-more-container">
+            <button id="loadMoreBtn" class="btn">Carregar Mais</button>
+            <div id="loading" class="loading hidden">Carregando...</div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
